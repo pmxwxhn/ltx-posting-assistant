@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.log
+*.exe
+config-ltx.json
+config.json
+drafts-data.json
+actress-map.db
+work/
+out/
+.ltxtmp/
+deploy/

@@ -1,0 +1,33 @@
+{
+  "appearance": "dark",
+  "folders": {
+    "todo": "LTX/代发帖",
+    "material": "LTX/素材文件夹",
+    "engine_shot": "LTX/工程图",
+    "log_dir": "LTX/日志",
+    "dup_shot": "LTX/查重图",
+    "water_finish": "LTX/水印压制",
+    "upload_shot": "LTX/上传截图",
+    "work": "LTX/work",
+    "out": "LTX/out"
+  },
+  "tools": {
+    "scripts": ".",
+    "potplayer": "C:/Program Files/PotPlayer/PotPlayerMini64.exe",
+    "ffmpeg": "C:/ffmpeg/bin/ffmpeg.exe",
+    "ffprobe": "C:/ffmpeg/bin/ffprobe.exe",
+    "node": "node",
+    "promo_img": "LTX/文宣图.png",
+    "logo": "LTX/logo.png"
+  },
+  "post": {
+    "board": "AI专区（LTX）",
+    "ltx_version": "13.2",
+    "gif_count": 12,
+    "quality": "v1_high",
+    "concurrent": 2,
+    "bitrate": 8000,
+    "title_actress": false,
+    "magnet_links": ""
+  }
+}
